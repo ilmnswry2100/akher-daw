@@ -1,0 +1,3916 @@
+{
+  "version": 1,
+  "levels": [
+    {
+      "id": "w1_l1",
+      "world": 1,
+      "index": 1,
+      "size": 5,
+      "objects": [
+        {
+          "type": "source",
+          "x": 0,
+          "y": 0,
+          "direction": "down"
+        },
+        {
+          "type": "wall",
+          "x": 1,
+          "y": 1
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 2,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 2,
+          "y": 2,
+          "orientation": "/"
+        },
+        {
+          "type": "crystal",
+          "x": 2,
+          "y": 4,
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "id": "w1_l2",
+      "world": 1,
+      "index": 2,
+      "size": 5,
+      "objects": [
+        {
+          "type": "source",
+          "x": 0,
+          "y": 4,
+          "direction": "right"
+        },
+        {
+          "type": "wall",
+          "x": 1,
+          "y": 0
+        },
+        {
+          "type": "wall",
+          "x": 1,
+          "y": 1
+        },
+        {
+          "type": "mirror",
+          "x": 3,
+          "y": 0,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 4,
+          "y": 0,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 3,
+          "y": 4,
+          "orientation": "\\"
+        },
+        {
+          "type": "crystal",
+          "x": 4,
+          "y": 2,
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "id": "w1_l3",
+      "world": 1,
+      "index": 3,
+      "size": 5,
+      "objects": [
+        {
+          "type": "source",
+          "x": 4,
+          "y": 1,
+          "direction": "left"
+        },
+        {
+          "type": "wall",
+          "x": 4,
+          "y": 2
+        },
+        {
+          "type": "mirror",
+          "x": 1,
+          "y": 1,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 4,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 1,
+          "y": 4,
+          "orientation": "/"
+        },
+        {
+          "type": "crystal",
+          "x": 0,
+          "y": 1,
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "id": "w1_l4",
+      "world": 1,
+      "index": 4,
+      "size": 5,
+      "objects": [
+        {
+          "type": "source",
+          "x": 2,
+          "y": 0,
+          "direction": "down"
+        },
+        {
+          "type": "wall",
+          "x": 0,
+          "y": 1
+        },
+        {
+          "type": "wall",
+          "x": 3,
+          "y": 3
+        },
+        {
+          "type": "wall",
+          "x": 4,
+          "y": 3
+        },
+        {
+          "type": "mirror",
+          "x": 1,
+          "y": 3,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 1,
+          "y": 4,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 2,
+          "y": 4,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 4,
+          "y": 4,
+          "orientation": "\\"
+        },
+        {
+          "type": "crystal",
+          "x": 0,
+          "y": 3,
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "id": "w1_l5",
+      "world": 1,
+      "index": 5,
+      "size": 5,
+      "objects": [
+        {
+          "type": "source",
+          "x": 2,
+          "y": 4,
+          "direction": "up"
+        },
+        {
+          "type": "wall",
+          "x": 2,
+          "y": 0
+        },
+        {
+          "type": "wall",
+          "x": 0,
+          "y": 1
+        },
+        {
+          "type": "mirror",
+          "x": 3,
+          "y": 0,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 2,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 2,
+          "y": 2,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 4,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 1,
+          "y": 4,
+          "orientation": "\\"
+        },
+        {
+          "type": "crystal",
+          "x": 1,
+          "y": 1,
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "id": "w1_l6",
+      "world": 1,
+      "index": 6,
+      "size": 6,
+      "objects": [
+        {
+          "type": "source",
+          "x": 0,
+          "y": 0,
+          "direction": "right"
+        },
+        {
+          "type": "mirror",
+          "x": 2,
+          "y": 0,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 1,
+          "y": 2,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 4,
+          "y": 2,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 4,
+          "y": 4,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 1,
+          "y": 5,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 2,
+          "y": 5,
+          "orientation": "\\"
+        },
+        {
+          "type": "crystal",
+          "x": 4,
+          "y": 0,
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "id": "w1_l7",
+      "world": 1,
+      "index": 7,
+      "size": 6,
+      "objects": [
+        {
+          "type": "source",
+          "x": 5,
+          "y": 5,
+          "direction": "left"
+        },
+        {
+          "type": "wall",
+          "x": 0,
+          "y": 4
+        },
+        {
+          "type": "mirror",
+          "x": 3,
+          "y": 0,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 4,
+          "y": 0,
+          "orientation": "\\",
+          "fixed": true
+        },
+        {
+          "type": "mirror",
+          "x": 2,
+          "y": 1,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 2,
+          "y": 2,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 2,
+          "y": 3,
+          "orientation": "\\",
+          "fixed": true
+        },
+        {
+          "type": "mirror",
+          "x": 4,
+          "y": 3,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 5,
+          "y": 3,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 3,
+          "y": 5,
+          "orientation": "/"
+        },
+        {
+          "type": "crystal",
+          "x": 0,
+          "y": 2,
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "id": "w1_l8",
+      "world": 1,
+      "index": 8,
+      "size": 6,
+      "objects": [
+        {
+          "type": "source",
+          "x": 5,
+          "y": 5,
+          "direction": "left"
+        },
+        {
+          "type": "wall",
+          "x": 1,
+          "y": 5
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 0,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 3,
+          "y": 2,
+          "orientation": "/",
+          "fixed": true
+        },
+        {
+          "type": "mirror",
+          "x": 5,
+          "y": 2,
+          "orientation": "\\",
+          "fixed": true
+        },
+        {
+          "type": "mirror",
+          "x": 1,
+          "y": 3,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 5,
+          "y": 3,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 5,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 3,
+          "y": 5,
+          "orientation": "/"
+        },
+        {
+          "type": "crystal",
+          "x": 1,
+          "y": 0,
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "id": "w1_l9",
+      "world": 1,
+      "index": 9,
+      "size": 6,
+      "objects": [
+        {
+          "type": "source",
+          "x": 0,
+          "y": 5,
+          "direction": "right"
+        },
+        {
+          "type": "wall",
+          "x": 3,
+          "y": 0
+        },
+        {
+          "type": "wall",
+          "x": 4,
+          "y": 1
+        },
+        {
+          "type": "mirror",
+          "x": 1,
+          "y": 1,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 3,
+          "y": 1,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 2,
+          "y": 3,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 4,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 1,
+          "y": 4,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 3,
+          "y": 5,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 5,
+          "y": 5,
+          "orientation": "\\"
+        },
+        {
+          "type": "crystal",
+          "x": 0,
+          "y": 0,
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "id": "w1_l10",
+      "world": 1,
+      "index": 10,
+      "size": 6,
+      "objects": [
+        {
+          "type": "source",
+          "x": 0,
+          "y": 5,
+          "direction": "right"
+        },
+        {
+          "type": "wall",
+          "x": 2,
+          "y": 2
+        },
+        {
+          "type": "wall",
+          "x": 1,
+          "y": 4
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 0,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 4,
+          "y": 0,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 1,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 5,
+          "y": 1,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 2,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 4,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 4,
+          "y": 4,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 5,
+          "y": 4,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 4,
+          "y": 5,
+          "orientation": "\\"
+        },
+        {
+          "type": "crystal",
+          "x": 4,
+          "y": 3,
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "id": "w2_l1",
+      "world": 2,
+      "index": 1,
+      "size": 5,
+      "objects": [
+        {
+          "type": "source",
+          "x": 0,
+          "y": 2,
+          "direction": "right"
+        },
+        {
+          "type": "wall",
+          "x": 1,
+          "y": 0
+        },
+        {
+          "type": "wall",
+          "x": 0,
+          "y": 3
+        },
+        {
+          "type": "wall",
+          "x": 2,
+          "y": 4
+        },
+        {
+          "type": "mirror",
+          "x": 3,
+          "y": 3,
+          "orientation": "/"
+        },
+        {
+          "type": "splitter",
+          "x": 3,
+          "y": 2,
+          "orientation": "/"
+        },
+        {
+          "type": "crystal",
+          "x": 4,
+          "y": 2,
+          "color": "white"
+        },
+        {
+          "type": "crystal",
+          "x": 4,
+          "y": 3,
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "id": "w2_l2",
+      "world": 2,
+      "index": 2,
+      "size": 5,
+      "objects": [
+        {
+          "type": "source",
+          "x": 4,
+          "y": 2,
+          "direction": "left"
+        },
+        {
+          "type": "wall",
+          "x": 2,
+          "y": 1
+        },
+        {
+          "type": "wall",
+          "x": 4,
+          "y": 1
+        },
+        {
+          "type": "wall",
+          "x": 3,
+          "y": 4
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 3,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 3,
+          "y": 3,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 4,
+          "orientation": "\\"
+        },
+        {
+          "type": "splitter",
+          "x": 3,
+          "y": 2,
+          "orientation": "\\"
+        },
+        {
+          "type": "crystal",
+          "x": 2,
+          "y": 2,
+          "color": "white"
+        },
+        {
+          "type": "crystal",
+          "x": 2,
+          "y": 4,
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "id": "w2_l3",
+      "world": 2,
+      "index": 3,
+      "size": 5,
+      "objects": [
+        {
+          "type": "source",
+          "x": 4,
+          "y": 3,
+          "direction": "left"
+        },
+        {
+          "type": "wall",
+          "x": 0,
+          "y": 2
+        },
+        {
+          "type": "wall",
+          "x": 4,
+          "y": 2
+        },
+        {
+          "type": "mirror",
+          "x": 3,
+          "y": 4,
+          "orientation": "/"
+        },
+        {
+          "type": "splitter",
+          "x": 3,
+          "y": 3,
+          "orientation": "\\"
+        },
+        {
+          "type": "crystal",
+          "x": 1,
+          "y": 3,
+          "color": "white"
+        },
+        {
+          "type": "crystal",
+          "x": 4,
+          "y": 4,
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "id": "w2_l4",
+      "world": 2,
+      "index": 4,
+      "size": 5,
+      "objects": [
+        {
+          "type": "source",
+          "x": 4,
+          "y": 2,
+          "direction": "left"
+        },
+        {
+          "type": "wall",
+          "x": 2,
+          "y": 1
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 1,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 3,
+          "y": 1,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 2,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 4,
+          "orientation": "\\"
+        },
+        {
+          "type": "splitter",
+          "x": 3,
+          "y": 4,
+          "orientation": "\\"
+        },
+        {
+          "type": "crystal",
+          "x": 4,
+          "y": 1,
+          "color": "white"
+        },
+        {
+          "type": "crystal",
+          "x": 4,
+          "y": 4,
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "id": "w2_l5",
+      "world": 2,
+      "index": 5,
+      "size": 5,
+      "objects": [
+        {
+          "type": "source",
+          "x": 0,
+          "y": 4,
+          "direction": "up"
+        },
+        {
+          "type": "wall",
+          "x": 4,
+          "y": 0
+        },
+        {
+          "type": "mirror",
+          "x": 2,
+          "y": 1,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 1,
+          "y": 2,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 4,
+          "y": 2,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 4,
+          "y": 3,
+          "orientation": "/"
+        },
+        {
+          "type": "splitter",
+          "x": 0,
+          "y": 3,
+          "orientation": "/"
+        },
+        {
+          "type": "crystal",
+          "x": 1,
+          "y": 0,
+          "color": "white"
+        },
+        {
+          "type": "crystal",
+          "x": 0,
+          "y": 2,
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "id": "w2_l6",
+      "world": 2,
+      "index": 6,
+      "size": 6,
+      "objects": [
+        {
+          "type": "source",
+          "x": 2,
+          "y": 0,
+          "direction": "down"
+        },
+        {
+          "type": "wall",
+          "x": 1,
+          "y": 2
+        },
+        {
+          "type": "mirror",
+          "x": 3,
+          "y": 0,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 5,
+          "y": 0,
+          "orientation": "\\",
+          "fixed": true
+        },
+        {
+          "type": "mirror",
+          "x": 1,
+          "y": 1,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 5,
+          "y": 2,
+          "orientation": "/",
+          "fixed": true
+        },
+        {
+          "type": "mirror",
+          "x": 2,
+          "y": 5,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 3,
+          "y": 5,
+          "orientation": "/"
+        },
+        {
+          "type": "splitter",
+          "x": 2,
+          "y": 2,
+          "orientation": "/"
+        },
+        {
+          "type": "splitter",
+          "x": 4,
+          "y": 5,
+          "orientation": "/"
+        },
+        {
+          "type": "crystal",
+          "x": 4,
+          "y": 3,
+          "color": "white"
+        },
+        {
+          "type": "crystal",
+          "x": 0,
+          "y": 5,
+          "color": "white"
+        },
+        {
+          "type": "crystal",
+          "x": 5,
+          "y": 5,
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "id": "w2_l7",
+      "world": 2,
+      "index": 7,
+      "size": 6,
+      "objects": [
+        {
+          "type": "source",
+          "x": 5,
+          "y": 3,
+          "direction": "left"
+        },
+        {
+          "type": "wall",
+          "x": 5,
+          "y": 0
+        },
+        {
+          "type": "wall",
+          "x": 3,
+          "y": 2
+        },
+        {
+          "type": "wall",
+          "x": 5,
+          "y": 4
+        },
+        {
+          "type": "mirror",
+          "x": 1,
+          "y": 0,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 4,
+          "y": 0,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 2,
+          "y": 1,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 1,
+          "y": 2,
+          "orientation": "/",
+          "fixed": true
+        },
+        {
+          "type": "mirror",
+          "x": 2,
+          "y": 2,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 3,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 1,
+          "y": 5,
+          "orientation": "\\",
+          "fixed": true
+        },
+        {
+          "type": "splitter",
+          "x": 0,
+          "y": 1,
+          "orientation": "\\"
+        },
+        {
+          "type": "crystal",
+          "x": 0,
+          "y": 0,
+          "color": "white"
+        },
+        {
+          "type": "crystal",
+          "x": 4,
+          "y": 5,
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "id": "w2_l8",
+      "world": 2,
+      "index": 8,
+      "size": 6,
+      "objects": [
+        {
+          "type": "source",
+          "x": 5,
+          "y": 3,
+          "direction": "left"
+        },
+        {
+          "type": "mirror",
+          "x": 1,
+          "y": 1,
+          "orientation": "\\",
+          "fixed": true
+        },
+        {
+          "type": "mirror",
+          "x": 4,
+          "y": 2,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 5,
+          "y": 2,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 3,
+          "orientation": "\\",
+          "fixed": true
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 5,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 4,
+          "y": 5,
+          "orientation": "\\"
+        },
+        {
+          "type": "splitter",
+          "x": 0,
+          "y": 2,
+          "orientation": "\\"
+        },
+        {
+          "type": "crystal",
+          "x": 0,
+          "y": 0,
+          "color": "white"
+        },
+        {
+          "type": "crystal",
+          "x": 0,
+          "y": 4,
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "id": "w2_l9",
+      "world": 2,
+      "index": 9,
+      "size": 6,
+      "objects": [
+        {
+          "type": "source",
+          "x": 5,
+          "y": 4,
+          "direction": "left"
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 0,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 1,
+          "y": 0,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 1,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 4,
+          "y": 2,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 1,
+          "y": 5,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 2,
+          "y": 5,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 4,
+          "y": 5,
+          "orientation": "/"
+        },
+        {
+          "type": "splitter",
+          "x": 2,
+          "y": 4,
+          "orientation": "\\"
+        },
+        {
+          "type": "crystal",
+          "x": 4,
+          "y": 1,
+          "color": "white"
+        },
+        {
+          "type": "crystal",
+          "x": 0,
+          "y": 4,
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "id": "w2_l10",
+      "world": 2,
+      "index": 10,
+      "size": 6,
+      "objects": [
+        {
+          "type": "source",
+          "x": 2,
+          "y": 0,
+          "direction": "down"
+        },
+        {
+          "type": "wall",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "type": "wall",
+          "x": 3,
+          "y": 5
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 1,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 3,
+          "y": 1,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 5,
+          "y": 1,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 4,
+          "y": 2,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 1,
+          "y": 3,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 3,
+          "y": 3,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 5,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 4,
+          "y": 5,
+          "orientation": "\\"
+        },
+        {
+          "type": "splitter",
+          "x": 2,
+          "y": 1,
+          "orientation": "\\"
+        },
+        {
+          "type": "splitter",
+          "x": 1,
+          "y": 5,
+          "orientation": "\\"
+        },
+        {
+          "type": "crystal",
+          "x": 5,
+          "y": 3,
+          "color": "white"
+        },
+        {
+          "type": "crystal",
+          "x": 2,
+          "y": 4,
+          "color": "white"
+        },
+        {
+          "type": "crystal",
+          "x": 5,
+          "y": 5,
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "id": "w3_l1",
+      "world": 3,
+      "index": 1,
+      "size": 6,
+      "objects": [
+        {
+          "type": "source",
+          "x": 0,
+          "y": 5,
+          "direction": "up"
+        },
+        {
+          "type": "wall",
+          "x": 3,
+          "y": 1
+        },
+        {
+          "type": "wall",
+          "x": 5,
+          "y": 2
+        },
+        {
+          "type": "wall",
+          "x": 3,
+          "y": 4
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 0,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 1,
+          "y": 0,
+          "orientation": "/"
+        },
+        {
+          "type": "filter",
+          "x": 0,
+          "y": 1,
+          "color": "blue"
+        },
+        {
+          "type": "crystal",
+          "x": 1,
+          "y": 5,
+          "color": "blue"
+        }
+      ]
+    },
+    {
+      "id": "w3_l2",
+      "world": 3,
+      "index": 2,
+      "size": 6,
+      "objects": [
+        {
+          "type": "source",
+          "x": 0,
+          "y": 1,
+          "direction": "right"
+        },
+        {
+          "type": "wall",
+          "x": 3,
+          "y": 3
+        },
+        {
+          "type": "mirror",
+          "x": 4,
+          "y": 0,
+          "orientation": "/"
+        },
+        {
+          "type": "splitter",
+          "x": 4,
+          "y": 1,
+          "orientation": "\\"
+        },
+        {
+          "type": "filter",
+          "x": 3,
+          "y": 1,
+          "color": "red"
+        },
+        {
+          "type": "crystal",
+          "x": 2,
+          "y": 0,
+          "color": "red"
+        },
+        {
+          "type": "crystal",
+          "x": 5,
+          "y": 1,
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "id": "w3_l3",
+      "world": 3,
+      "index": 3,
+      "size": 6,
+      "objects": [
+        {
+          "type": "source",
+          "x": 0,
+          "y": 3,
+          "direction": "right"
+        },
+        {
+          "type": "wall",
+          "x": 1,
+          "y": 4
+        },
+        {
+          "type": "mirror",
+          "x": 4,
+          "y": 2,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 5,
+          "y": 3,
+          "orientation": "/"
+        },
+        {
+          "type": "splitter",
+          "x": 5,
+          "y": 2,
+          "orientation": "/"
+        },
+        {
+          "type": "filter",
+          "x": 1,
+          "y": 3,
+          "color": "red"
+        },
+        {
+          "type": "crystal",
+          "x": 4,
+          "y": 0,
+          "color": "red"
+        },
+        {
+          "type": "crystal",
+          "x": 5,
+          "y": 0,
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "id": "w3_l4",
+      "world": 3,
+      "index": 4,
+      "size": 6,
+      "objects": [
+        {
+          "type": "source",
+          "x": 5,
+          "y": 2,
+          "direction": "left"
+        },
+        {
+          "type": "wall",
+          "x": 5,
+          "y": 0
+        },
+        {
+          "type": "wall",
+          "x": 3,
+          "y": 3
+        },
+        {
+          "type": "wall",
+          "x": 4,
+          "y": 3
+        },
+        {
+          "type": "wall",
+          "x": 4,
+          "y": 4
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 0,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 4,
+          "y": 0,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 2,
+          "orientation": "\\",
+          "fixed": true
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 4,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 2,
+          "y": 4,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 2,
+          "y": 5,
+          "orientation": "/",
+          "fixed": true
+        },
+        {
+          "type": "splitter",
+          "x": 2,
+          "y": 0,
+          "orientation": "/"
+        },
+        {
+          "type": "filter",
+          "x": 1,
+          "y": 2,
+          "color": "red"
+        },
+        {
+          "type": "filter",
+          "x": 4,
+          "y": 2,
+          "color": "green"
+        },
+        {
+          "type": "crystal",
+          "x": 4,
+          "y": 1,
+          "color": "red"
+        },
+        {
+          "type": "crystal",
+          "x": 0,
+          "y": 5,
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "id": "w3_l5",
+      "world": 3,
+      "index": 5,
+      "size": 7,
+      "objects": [
+        {
+          "type": "source",
+          "x": 6,
+          "y": 6,
+          "direction": "left"
+        },
+        {
+          "type": "wall",
+          "x": 1,
+          "y": 0
+        },
+        {
+          "type": "wall",
+          "x": 0,
+          "y": 1
+        },
+        {
+          "type": "wall",
+          "x": 6,
+          "y": 2
+        },
+        {
+          "type": "wall",
+          "x": 0,
+          "y": 4
+        },
+        {
+          "type": "mirror",
+          "x": 2,
+          "y": 0,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 3,
+          "y": 0,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 6,
+          "y": 4,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 1,
+          "y": 6,
+          "orientation": "/"
+        },
+        {
+          "type": "splitter",
+          "x": 2,
+          "y": 6,
+          "orientation": "\\"
+        },
+        {
+          "type": "filter",
+          "x": 5,
+          "y": 6,
+          "color": "red"
+        },
+        {
+          "type": "crystal",
+          "x": 3,
+          "y": 3,
+          "color": "red"
+        },
+        {
+          "type": "crystal",
+          "x": 1,
+          "y": 5,
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "id": "w3_l6",
+      "world": 3,
+      "index": 6,
+      "size": 7,
+      "objects": [
+        {
+          "type": "source",
+          "x": 4,
+          "y": 0,
+          "direction": "down"
+        },
+        {
+          "type": "wall",
+          "x": 1,
+          "y": 2
+        },
+        {
+          "type": "mirror",
+          "x": 5,
+          "y": 0,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 6,
+          "y": 0,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 2,
+          "y": 1,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 5,
+          "y": 3,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 4,
+          "y": 6,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 6,
+          "y": 6,
+          "orientation": "\\"
+        },
+        {
+          "type": "splitter",
+          "x": 5,
+          "y": 2,
+          "orientation": "/"
+        },
+        {
+          "type": "filter",
+          "x": 4,
+          "y": 1,
+          "color": "red"
+        },
+        {
+          "type": "filter",
+          "x": 4,
+          "y": 5,
+          "color": "blue"
+        },
+        {
+          "type": "crystal",
+          "x": 6,
+          "y": 2,
+          "color": "blue"
+        },
+        {
+          "type": "crystal",
+          "x": 2,
+          "y": 3,
+          "color": "blue"
+        }
+      ]
+    },
+    {
+      "id": "w3_l7",
+      "world": 3,
+      "index": 7,
+      "size": 7,
+      "objects": [
+        {
+          "type": "source",
+          "x": 6,
+          "y": 0,
+          "direction": "left"
+        },
+        {
+          "type": "wall",
+          "x": 2,
+          "y": 4
+        },
+        {
+          "type": "wall",
+          "x": 3,
+          "y": 6
+        },
+        {
+          "type": "wall",
+          "x": 5,
+          "y": 6
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 1,
+          "orientation": "/",
+          "fixed": true
+        },
+        {
+          "type": "mirror",
+          "x": 5,
+          "y": 1,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 2,
+          "y": 3,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 4,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 1,
+          "y": 4,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 5,
+          "y": 4,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 6,
+          "y": 5,
+          "orientation": "/"
+        },
+        {
+          "type": "splitter",
+          "x": 1,
+          "y": 0,
+          "orientation": "/",
+          "fixed": true
+        },
+        {
+          "type": "filter",
+          "x": 3,
+          "y": 0,
+          "color": "blue"
+        },
+        {
+          "type": "filter",
+          "x": 5,
+          "y": 0,
+          "color": "red"
+        },
+        {
+          "type": "crystal",
+          "x": 0,
+          "y": 0,
+          "color": "blue"
+        },
+        {
+          "type": "crystal",
+          "x": 6,
+          "y": 4,
+          "color": "blue"
+        }
+      ]
+    },
+    {
+      "id": "w3_l8",
+      "world": 3,
+      "index": 8,
+      "size": 7,
+      "objects": [
+        {
+          "type": "source",
+          "x": 0,
+          "y": 6,
+          "direction": "up"
+        },
+        {
+          "type": "wall",
+          "x": 4,
+          "y": 5
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 0,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 1,
+          "y": 1,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 3,
+          "y": 1,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 3,
+          "y": 4,
+          "orientation": "\\",
+          "fixed": true
+        },
+        {
+          "type": "mirror",
+          "x": 5,
+          "y": 4,
+          "orientation": "/",
+          "fixed": true
+        },
+        {
+          "type": "mirror",
+          "x": 2,
+          "y": 5,
+          "orientation": "/"
+        },
+        {
+          "type": "splitter",
+          "x": 5,
+          "y": 0,
+          "orientation": "/"
+        },
+        {
+          "type": "filter",
+          "x": 2,
+          "y": 0,
+          "color": "blue"
+        },
+        {
+          "type": "filter",
+          "x": 0,
+          "y": 1,
+          "color": "green"
+        },
+        {
+          "type": "crystal",
+          "x": 6,
+          "y": 0,
+          "color": "blue"
+        },
+        {
+          "type": "crystal",
+          "x": 6,
+          "y": 1,
+          "color": "blue"
+        }
+      ]
+    },
+    {
+      "id": "w3_l9",
+      "world": 3,
+      "index": 9,
+      "size": 7,
+      "objects": [
+        {
+          "type": "source",
+          "x": 2,
+          "y": 0,
+          "direction": "down"
+        },
+        {
+          "type": "wall",
+          "x": 4,
+          "y": 3
+        },
+        {
+          "type": "wall",
+          "x": 0,
+          "y": 6
+        },
+        {
+          "type": "wall",
+          "x": 1,
+          "y": 6
+        },
+        {
+          "type": "mirror",
+          "x": 6,
+          "y": 0,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 1,
+          "y": 1,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 4,
+          "y": 2,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 3,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 3,
+          "y": 3,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 4,
+          "orientation": "\\",
+          "fixed": true
+        },
+        {
+          "type": "mirror",
+          "x": 1,
+          "y": 4,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 2,
+          "y": 6,
+          "orientation": "\\",
+          "fixed": true
+        },
+        {
+          "type": "mirror",
+          "x": 6,
+          "y": 6,
+          "orientation": "\\"
+        },
+        {
+          "type": "splitter",
+          "x": 3,
+          "y": 6,
+          "orientation": "\\"
+        },
+        {
+          "type": "filter",
+          "x": 2,
+          "y": 4,
+          "color": "green"
+        },
+        {
+          "type": "filter",
+          "x": 2,
+          "y": 5,
+          "color": "blue"
+        },
+        {
+          "type": "crystal",
+          "x": 5,
+          "y": 1,
+          "color": "blue"
+        },
+        {
+          "type": "crystal",
+          "x": 6,
+          "y": 4,
+          "color": "blue"
+        }
+      ]
+    },
+    {
+      "id": "w3_l10",
+      "world": 3,
+      "index": 10,
+      "size": 7,
+      "objects": [
+        {
+          "type": "source",
+          "x": 0,
+          "y": 3,
+          "direction": "right"
+        },
+        {
+          "type": "wall",
+          "x": 4,
+          "y": 5
+        },
+        {
+          "type": "mirror",
+          "x": 2,
+          "y": 1,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 3,
+          "y": 1,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 5,
+          "y": 1,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 4,
+          "y": 2,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 5,
+          "y": 2,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 6,
+          "y": 2,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 6,
+          "y": 3,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 2,
+          "y": 6,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 6,
+          "y": 6,
+          "orientation": "\\"
+        },
+        {
+          "type": "splitter",
+          "x": 3,
+          "y": 6,
+          "orientation": "/"
+        },
+        {
+          "type": "filter",
+          "x": 2,
+          "y": 3,
+          "color": "blue"
+        },
+        {
+          "type": "filter",
+          "x": 5,
+          "y": 3,
+          "color": "green"
+        },
+        {
+          "type": "crystal",
+          "x": 6,
+          "y": 0,
+          "color": "green"
+        },
+        {
+          "type": "crystal",
+          "x": 2,
+          "y": 4,
+          "color": "green"
+        }
+      ]
+    },
+    {
+      "id": "w4_l1",
+      "world": 4,
+      "index": 1,
+      "size": 6,
+      "objects": [
+        {
+          "type": "source",
+          "x": 5,
+          "y": 5,
+          "direction": "left"
+        },
+        {
+          "type": "wall",
+          "x": 2,
+          "y": 1
+        },
+        {
+          "type": "wall",
+          "x": 4,
+          "y": 3
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 0,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 4,
+          "orientation": "/"
+        },
+        {
+          "type": "portal",
+          "x": 3,
+          "y": 0,
+          "pairId": "A"
+        },
+        {
+          "type": "portal",
+          "x": 4,
+          "y": 5,
+          "pairId": "A"
+        },
+        {
+          "type": "crystal",
+          "x": 3,
+          "y": 4,
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "id": "w4_l2",
+      "world": 4,
+      "index": 2,
+      "size": 6,
+      "objects": [
+        {
+          "type": "source",
+          "x": 3,
+          "y": 5,
+          "direction": "up"
+        },
+        {
+          "type": "wall",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "type": "wall",
+          "x": 4,
+          "y": 2
+        },
+        {
+          "type": "mirror",
+          "x": 3,
+          "y": 0,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 3,
+          "y": 3,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 3,
+          "y": 4,
+          "orientation": "/"
+        },
+        {
+          "type": "portal",
+          "x": 5,
+          "y": 0,
+          "pairId": "A"
+        },
+        {
+          "type": "portal",
+          "x": 0,
+          "y": 4,
+          "pairId": "A"
+        },
+        {
+          "type": "crystal",
+          "x": 1,
+          "y": 3,
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "id": "w4_l3",
+      "world": 4,
+      "index": 3,
+      "size": 6,
+      "objects": [
+        {
+          "type": "source",
+          "x": 0,
+          "y": 3,
+          "direction": "right"
+        },
+        {
+          "type": "wall",
+          "x": 5,
+          "y": 1
+        },
+        {
+          "type": "mirror",
+          "x": 1,
+          "y": 3,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 2,
+          "y": 4,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 2,
+          "y": 5,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 5,
+          "y": 5,
+          "orientation": "\\"
+        },
+        {
+          "type": "portal",
+          "x": 5,
+          "y": 2,
+          "pairId": "A"
+        },
+        {
+          "type": "portal",
+          "x": 1,
+          "y": 5,
+          "pairId": "A"
+        },
+        {
+          "type": "crystal",
+          "x": 0,
+          "y": 4,
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "id": "w4_l4",
+      "world": 4,
+      "index": 4,
+      "size": 6,
+      "objects": [
+        {
+          "type": "source",
+          "x": 4,
+          "y": 0,
+          "direction": "down"
+        },
+        {
+          "type": "wall",
+          "x": 1,
+          "y": 1
+        },
+        {
+          "type": "mirror",
+          "x": 3,
+          "y": 0,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 3,
+          "y": 3,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 4,
+          "y": 3,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 3,
+          "y": 5,
+          "orientation": "/"
+        },
+        {
+          "type": "portal",
+          "x": 2,
+          "y": 0,
+          "pairId": "A"
+        },
+        {
+          "type": "portal",
+          "x": 5,
+          "y": 3,
+          "pairId": "A"
+        },
+        {
+          "type": "crystal",
+          "x": 1,
+          "y": 3,
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "id": "w4_l5",
+      "world": 4,
+      "index": 5,
+      "size": 7,
+      "objects": [
+        {
+          "type": "source",
+          "x": 5,
+          "y": 6,
+          "direction": "up"
+        },
+        {
+          "type": "wall",
+          "x": 3,
+          "y": 6
+        },
+        {
+          "type": "mirror",
+          "x": 5,
+          "y": 0,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 4,
+          "y": 1,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 2,
+          "y": 2,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 2,
+          "y": 4,
+          "orientation": "\\"
+        },
+        {
+          "type": "splitter",
+          "x": 5,
+          "y": 5,
+          "orientation": "/"
+        },
+        {
+          "type": "portal",
+          "x": 1,
+          "y": 4,
+          "pairId": "A"
+        },
+        {
+          "type": "portal",
+          "x": 6,
+          "y": 5,
+          "pairId": "A"
+        },
+        {
+          "type": "crystal",
+          "x": 4,
+          "y": 0,
+          "color": "white"
+        },
+        {
+          "type": "crystal",
+          "x": 0,
+          "y": 2,
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "id": "w4_l6",
+      "world": 4,
+      "index": 6,
+      "size": 7,
+      "objects": [
+        {
+          "type": "source",
+          "x": 0,
+          "y": 0,
+          "direction": "right"
+        },
+        {
+          "type": "wall",
+          "x": 6,
+          "y": 3
+        },
+        {
+          "type": "mirror",
+          "x": 4,
+          "y": 0,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 1,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 4,
+          "y": 1,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 3,
+          "y": 2,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 4,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 3,
+          "y": 4,
+          "orientation": "\\"
+        },
+        {
+          "type": "splitter",
+          "x": 1,
+          "y": 0,
+          "orientation": "/"
+        },
+        {
+          "type": "portal",
+          "x": 1,
+          "y": 2,
+          "pairId": "A"
+        },
+        {
+          "type": "portal",
+          "x": 3,
+          "y": 3,
+          "pairId": "A"
+        },
+        {
+          "type": "crystal",
+          "x": 3,
+          "y": 0,
+          "color": "white"
+        },
+        {
+          "type": "crystal",
+          "x": 6,
+          "y": 0,
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "id": "w4_l7",
+      "world": 4,
+      "index": 7,
+      "size": 7,
+      "objects": [
+        {
+          "type": "source",
+          "x": 6,
+          "y": 4,
+          "direction": "left"
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 0,
+          "orientation": "/",
+          "fixed": true
+        },
+        {
+          "type": "mirror",
+          "x": 3,
+          "y": 0,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 4,
+          "y": 1,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 4,
+          "y": 2,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 5,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 4,
+          "y": 5,
+          "orientation": "\\",
+          "fixed": true
+        },
+        {
+          "type": "mirror",
+          "x": 4,
+          "y": 6,
+          "orientation": "\\"
+        },
+        {
+          "type": "splitter",
+          "x": 2,
+          "y": 4,
+          "orientation": "/"
+        },
+        {
+          "type": "portal",
+          "x": 2,
+          "y": 1,
+          "pairId": "A"
+        },
+        {
+          "type": "portal",
+          "x": 3,
+          "y": 3,
+          "pairId": "A"
+        },
+        {
+          "type": "crystal",
+          "x": 0,
+          "y": 4,
+          "color": "white"
+        },
+        {
+          "type": "crystal",
+          "x": 0,
+          "y": 6,
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "id": "w4_l8",
+      "world": 4,
+      "index": 8,
+      "size": 7,
+      "objects": [
+        {
+          "type": "source",
+          "x": 0,
+          "y": 4,
+          "direction": "right"
+        },
+        {
+          "type": "wall",
+          "x": 0,
+          "y": 2
+        },
+        {
+          "type": "wall",
+          "x": 5,
+          "y": 3
+        },
+        {
+          "type": "wall",
+          "x": 5,
+          "y": 5
+        },
+        {
+          "type": "mirror",
+          "x": 3,
+          "y": 4,
+          "orientation": "\\",
+          "fixed": true
+        },
+        {
+          "type": "mirror",
+          "x": 6,
+          "y": 4,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 5,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 3,
+          "y": 6,
+          "orientation": "\\",
+          "fixed": true
+        },
+        {
+          "type": "mirror",
+          "x": 4,
+          "y": 6,
+          "orientation": "\\"
+        },
+        {
+          "type": "splitter",
+          "x": 3,
+          "y": 1,
+          "orientation": "/"
+        },
+        {
+          "type": "portal",
+          "x": 4,
+          "y": 1,
+          "pairId": "B"
+        },
+        {
+          "type": "portal",
+          "x": 2,
+          "y": 3,
+          "pairId": "A"
+        },
+        {
+          "type": "portal",
+          "x": 2,
+          "y": 6,
+          "pairId": "B"
+        },
+        {
+          "type": "portal",
+          "x": 6,
+          "y": 6,
+          "pairId": "A"
+        },
+        {
+          "type": "crystal",
+          "x": 3,
+          "y": 0,
+          "color": "white"
+        },
+        {
+          "type": "crystal",
+          "x": 1,
+          "y": 1,
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "id": "w4_l9",
+      "world": 4,
+      "index": 9,
+      "size": 7,
+      "objects": [
+        {
+          "type": "source",
+          "x": 0,
+          "y": 5,
+          "direction": "right"
+        },
+        {
+          "type": "wall",
+          "x": 4,
+          "y": 6
+        },
+        {
+          "type": "mirror",
+          "x": 3,
+          "y": 0,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 6,
+          "y": 0,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 3,
+          "y": 1,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 4,
+          "y": 1,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 6,
+          "y": 1,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 1,
+          "y": 4,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 5,
+          "y": 4,
+          "orientation": "/",
+          "fixed": true
+        },
+        {
+          "type": "mirror",
+          "x": 6,
+          "y": 5,
+          "orientation": "\\"
+        },
+        {
+          "type": "splitter",
+          "x": 2,
+          "y": 1,
+          "orientation": "/",
+          "fixed": true
+        },
+        {
+          "type": "portal",
+          "x": 6,
+          "y": 2,
+          "pairId": "A"
+        },
+        {
+          "type": "portal",
+          "x": 2,
+          "y": 4,
+          "pairId": "A"
+        },
+        {
+          "type": "crystal",
+          "x": 2,
+          "y": 0,
+          "color": "white"
+        },
+        {
+          "type": "crystal",
+          "x": 4,
+          "y": 3,
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "id": "w4_l10",
+      "world": 4,
+      "index": 10,
+      "size": 7,
+      "objects": [
+        {
+          "type": "source",
+          "x": 1,
+          "y": 0,
+          "direction": "down"
+        },
+        {
+          "type": "wall",
+          "x": 6,
+          "y": 4
+        },
+        {
+          "type": "mirror",
+          "x": 2,
+          "y": 0,
+          "orientation": "/",
+          "fixed": true
+        },
+        {
+          "type": "mirror",
+          "x": 3,
+          "y": 1,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 5,
+          "y": 1,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 3,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 4,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 2,
+          "y": 4,
+          "orientation": "/",
+          "fixed": true
+        },
+        {
+          "type": "mirror",
+          "x": 4,
+          "y": 4,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 6,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 3,
+          "y": 6,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 5,
+          "y": 6,
+          "orientation": "/"
+        },
+        {
+          "type": "splitter",
+          "x": 1,
+          "y": 2,
+          "orientation": "/"
+        },
+        {
+          "type": "portal",
+          "x": 5,
+          "y": 0,
+          "pairId": "A"
+        },
+        {
+          "type": "portal",
+          "x": 0,
+          "y": 2,
+          "pairId": "A"
+        },
+        {
+          "type": "crystal",
+          "x": 1,
+          "y": 3,
+          "color": "white"
+        },
+        {
+          "type": "crystal",
+          "x": 6,
+          "y": 6,
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "id": "w5_l1",
+      "world": 5,
+      "index": 1,
+      "size": 7,
+      "objects": [
+        {
+          "type": "source",
+          "x": 6,
+          "y": 1,
+          "direction": "left"
+        },
+        {
+          "type": "wall",
+          "x": 6,
+          "y": 0
+        },
+        {
+          "type": "wall",
+          "x": 5,
+          "y": 4
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 2,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 6,
+          "y": 2,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 5,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 6,
+          "y": 6,
+          "orientation": "/"
+        },
+        {
+          "type": "splitter",
+          "x": 6,
+          "y": 3,
+          "orientation": "/",
+          "fixed": true
+        },
+        {
+          "type": "filter",
+          "x": 1,
+          "y": 5,
+          "color": "blue"
+        },
+        {
+          "type": "portal",
+          "x": 0,
+          "y": 1,
+          "pairId": "A"
+        },
+        {
+          "type": "portal",
+          "x": 5,
+          "y": 5,
+          "pairId": "A"
+        },
+        {
+          "type": "crystal",
+          "x": 0,
+          "y": 3,
+          "color": "blue"
+        },
+        {
+          "type": "crystal",
+          "x": 1,
+          "y": 6,
+          "color": "blue"
+        }
+      ]
+    },
+    {
+      "id": "w5_l2",
+      "world": 5,
+      "index": 2,
+      "size": 7,
+      "objects": [
+        {
+          "type": "source",
+          "x": 0,
+          "y": 4,
+          "direction": "right"
+        },
+        {
+          "type": "wall",
+          "x": 1,
+          "y": 1
+        },
+        {
+          "type": "wall",
+          "x": 0,
+          "y": 3
+        },
+        {
+          "type": "mirror",
+          "x": 3,
+          "y": 4,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 6,
+          "y": 4,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 4,
+          "y": 5,
+          "orientation": "\\"
+        },
+        {
+          "type": "splitter",
+          "x": 3,
+          "y": 5,
+          "orientation": "\\"
+        },
+        {
+          "type": "filter",
+          "x": 1,
+          "y": 4,
+          "color": "green"
+        },
+        {
+          "type": "portal",
+          "x": 2,
+          "y": 4,
+          "pairId": "A"
+        },
+        {
+          "type": "portal",
+          "x": 1,
+          "y": 5,
+          "pairId": "A"
+        },
+        {
+          "type": "crystal",
+          "x": 6,
+          "y": 1,
+          "color": "green"
+        },
+        {
+          "type": "crystal",
+          "x": 4,
+          "y": 6,
+          "color": "green"
+        }
+      ]
+    },
+    {
+      "id": "w5_l3",
+      "world": 5,
+      "index": 3,
+      "size": 7,
+      "objects": [
+        {
+          "type": "source",
+          "x": 5,
+          "y": 0,
+          "direction": "down"
+        },
+        {
+          "type": "wall",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "type": "wall",
+          "x": 6,
+          "y": 4
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 3,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 1,
+          "y": 5,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 6,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 2,
+          "y": 6,
+          "orientation": "/"
+        },
+        {
+          "type": "splitter",
+          "x": 1,
+          "y": 2,
+          "orientation": "\\",
+          "fixed": true
+        },
+        {
+          "type": "splitter",
+          "x": 0,
+          "y": 5,
+          "orientation": "\\"
+        },
+        {
+          "type": "filter",
+          "x": 5,
+          "y": 3,
+          "color": "red"
+        },
+        {
+          "type": "filter",
+          "x": 2,
+          "y": 5,
+          "color": "blue"
+        },
+        {
+          "type": "portal",
+          "x": 2,
+          "y": 4,
+          "pairId": "A"
+        },
+        {
+          "type": "portal",
+          "x": 5,
+          "y": 5,
+          "pairId": "A"
+        },
+        {
+          "type": "crystal",
+          "x": 1,
+          "y": 0,
+          "color": "blue"
+        },
+        {
+          "type": "crystal",
+          "x": 0,
+          "y": 2,
+          "color": "blue"
+        },
+        {
+          "type": "crystal",
+          "x": 1,
+          "y": 3,
+          "color": "blue"
+        }
+      ]
+    },
+    {
+      "id": "w5_l4",
+      "world": 5,
+      "index": 4,
+      "size": 7,
+      "objects": [
+        {
+          "type": "source",
+          "x": 6,
+          "y": 3,
+          "direction": "left"
+        },
+        {
+          "type": "wall",
+          "x": 5,
+          "y": 5
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 0,
+          "orientation": "/",
+          "fixed": true
+        },
+        {
+          "type": "mirror",
+          "x": 4,
+          "y": 0,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 4,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 6,
+          "y": 5,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 6,
+          "orientation": "\\"
+        },
+        {
+          "type": "splitter",
+          "x": 4,
+          "y": 6,
+          "orientation": "\\"
+        },
+        {
+          "type": "filter",
+          "x": 1,
+          "y": 3,
+          "color": "green"
+        },
+        {
+          "type": "filter",
+          "x": 0,
+          "y": 5,
+          "color": "red"
+        },
+        {
+          "type": "portal",
+          "x": 0,
+          "y": 3,
+          "pairId": "A"
+        },
+        {
+          "type": "portal",
+          "x": 1,
+          "y": 4,
+          "pairId": "A"
+        },
+        {
+          "type": "crystal",
+          "x": 0,
+          "y": 2,
+          "color": "red"
+        },
+        {
+          "type": "crystal",
+          "x": 6,
+          "y": 6,
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "id": "w5_l5",
+      "world": 5,
+      "index": 5,
+      "size": 8,
+      "objects": [
+        {
+          "type": "source",
+          "x": 0,
+          "y": 5,
+          "direction": "right"
+        },
+        {
+          "type": "wall",
+          "x": 1,
+          "y": 3
+        },
+        {
+          "type": "mirror",
+          "x": 7,
+          "y": 3,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 6,
+          "y": 5,
+          "orientation": "\\"
+        },
+        {
+          "type": "splitter",
+          "x": 5,
+          "y": 2,
+          "orientation": "/"
+        },
+        {
+          "type": "splitter",
+          "x": 7,
+          "y": 2,
+          "orientation": "\\"
+        },
+        {
+          "type": "filter",
+          "x": 2,
+          "y": 5,
+          "color": "blue"
+        },
+        {
+          "type": "portal",
+          "x": 5,
+          "y": 3,
+          "pairId": "A"
+        },
+        {
+          "type": "portal",
+          "x": 5,
+          "y": 5,
+          "pairId": "A"
+        },
+        {
+          "type": "crystal",
+          "x": 5,
+          "y": 0,
+          "color": "blue"
+        },
+        {
+          "type": "crystal",
+          "x": 7,
+          "y": 0,
+          "color": "blue"
+        },
+        {
+          "type": "crystal",
+          "x": 0,
+          "y": 2,
+          "color": "blue"
+        }
+      ]
+    },
+    {
+      "id": "w5_l6",
+      "world": 5,
+      "index": 6,
+      "size": 8,
+      "objects": [
+        {
+          "type": "source",
+          "x": 6,
+          "y": 7,
+          "direction": "up"
+        },
+        {
+          "type": "wall",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "type": "mirror",
+          "x": 2,
+          "y": 0,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 5,
+          "y": 0,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 4,
+          "y": 2,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 5,
+          "y": 3,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 1,
+          "y": 4,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 4,
+          "y": 4,
+          "orientation": "/"
+        },
+        {
+          "type": "splitter",
+          "x": 5,
+          "y": 2,
+          "orientation": "\\"
+        },
+        {
+          "type": "filter",
+          "x": 6,
+          "y": 2,
+          "color": "blue"
+        },
+        {
+          "type": "portal",
+          "x": 6,
+          "y": 0,
+          "pairId": "A"
+        },
+        {
+          "type": "portal",
+          "x": 2,
+          "y": 1,
+          "pairId": "A"
+        },
+        {
+          "type": "crystal",
+          "x": 7,
+          "y": 3,
+          "color": "blue"
+        },
+        {
+          "type": "crystal",
+          "x": 6,
+          "y": 4,
+          "color": "blue"
+        }
+      ]
+    },
+    {
+      "id": "w5_l7",
+      "world": 5,
+      "index": 7,
+      "size": 8,
+      "objects": [
+        {
+          "type": "source",
+          "x": 0,
+          "y": 6,
+          "direction": "right"
+        },
+        {
+          "type": "wall",
+          "x": 3,
+          "y": 0
+        },
+        {
+          "type": "wall",
+          "x": 2,
+          "y": 3
+        },
+        {
+          "type": "mirror",
+          "x": 5,
+          "y": 1,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 6,
+          "y": 3,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 7,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 6,
+          "y": 7,
+          "orientation": "/"
+        },
+        {
+          "type": "splitter",
+          "x": 3,
+          "y": 3,
+          "orientation": "\\"
+        },
+        {
+          "type": "splitter",
+          "x": 3,
+          "y": 4,
+          "orientation": "\\"
+        },
+        {
+          "type": "filter",
+          "x": 5,
+          "y": 6,
+          "color": "red"
+        },
+        {
+          "type": "portal",
+          "x": 2,
+          "y": 4,
+          "pairId": "A"
+        },
+        {
+          "type": "portal",
+          "x": 7,
+          "y": 6,
+          "pairId": "A"
+        },
+        {
+          "type": "crystal",
+          "x": 3,
+          "y": 1,
+          "color": "red"
+        },
+        {
+          "type": "crystal",
+          "x": 7,
+          "y": 4,
+          "color": "red"
+        },
+        {
+          "type": "crystal",
+          "x": 7,
+          "y": 7,
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "id": "w5_l8",
+      "world": 5,
+      "index": 8,
+      "size": 8,
+      "objects": [
+        {
+          "type": "source",
+          "x": 7,
+          "y": 5,
+          "direction": "left"
+        },
+        {
+          "type": "wall",
+          "x": 4,
+          "y": 4
+        },
+        {
+          "type": "mirror",
+          "x": 1,
+          "y": 0,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 5,
+          "y": 0,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 7,
+          "y": 1,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 5,
+          "orientation": "/",
+          "fixed": true
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 7,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 6,
+          "y": 7,
+          "orientation": "/"
+        },
+        {
+          "type": "splitter",
+          "x": 5,
+          "y": 4,
+          "orientation": "/",
+          "fixed": true
+        },
+        {
+          "type": "splitter",
+          "x": 5,
+          "y": 7,
+          "orientation": "\\"
+        },
+        {
+          "type": "filter",
+          "x": 6,
+          "y": 5,
+          "color": "blue"
+        },
+        {
+          "type": "portal",
+          "x": 1,
+          "y": 5,
+          "pairId": "A"
+        },
+        {
+          "type": "portal",
+          "x": 3,
+          "y": 5,
+          "pairId": "A"
+        },
+        {
+          "type": "crystal",
+          "x": 7,
+          "y": 0,
+          "color": "blue"
+        },
+        {
+          "type": "crystal",
+          "x": 7,
+          "y": 4,
+          "color": "blue"
+        },
+        {
+          "type": "crystal",
+          "x": 6,
+          "y": 6,
+          "color": "blue"
+        }
+      ]
+    },
+    {
+      "id": "w5_l9",
+      "world": 5,
+      "index": 9,
+      "size": 8,
+      "objects": [
+        {
+          "type": "source",
+          "x": 0,
+          "y": 6,
+          "direction": "right"
+        },
+        {
+          "type": "wall",
+          "x": 6,
+          "y": 2
+        },
+        {
+          "type": "mirror",
+          "x": 1,
+          "y": 0,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 2,
+          "y": 1,
+          "orientation": "/",
+          "fixed": true
+        },
+        {
+          "type": "mirror",
+          "x": 3,
+          "y": 1,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 7,
+          "y": 1,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 3,
+          "y": 2,
+          "orientation": "/",
+          "fixed": true
+        },
+        {
+          "type": "mirror",
+          "x": 2,
+          "y": 3,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 7,
+          "y": 4,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 5,
+          "y": 7,
+          "orientation": "\\"
+        },
+        {
+          "type": "splitter",
+          "x": 7,
+          "y": 3,
+          "orientation": "\\"
+        },
+        {
+          "type": "filter",
+          "x": 6,
+          "y": 1,
+          "color": "blue"
+        },
+        {
+          "type": "filter",
+          "x": 3,
+          "y": 6,
+          "color": "green"
+        },
+        {
+          "type": "portal",
+          "x": 5,
+          "y": 1,
+          "pairId": "A"
+        },
+        {
+          "type": "portal",
+          "x": 7,
+          "y": 6,
+          "pairId": "A"
+        },
+        {
+          "type": "crystal",
+          "x": 0,
+          "y": 2,
+          "color": "blue"
+        },
+        {
+          "type": "crystal",
+          "x": 0,
+          "y": 4,
+          "color": "blue"
+        }
+      ]
+    },
+    {
+      "id": "w5_l10",
+      "world": 5,
+      "index": 10,
+      "size": 8,
+      "objects": [
+        {
+          "type": "source",
+          "x": 2,
+          "y": 7,
+          "direction": "up"
+        },
+        {
+          "type": "wall",
+          "x": 4,
+          "y": 3
+        },
+        {
+          "type": "wall",
+          "x": 3,
+          "y": 5
+        },
+        {
+          "type": "wall",
+          "x": 5,
+          "y": 5
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 1,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 0,
+          "y": 2,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 7,
+          "y": 2,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 3,
+          "y": 3,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 6,
+          "y": 3,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 7,
+          "y": 3,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 6,
+          "y": 4,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 7,
+          "y": 4,
+          "orientation": "/"
+        },
+        {
+          "type": "mirror",
+          "x": 6,
+          "y": 5,
+          "orientation": "\\"
+        },
+        {
+          "type": "mirror",
+          "x": 7,
+          "y": 6,
+          "orientation": "/",
+          "fixed": true
+        },
+        {
+          "type": "splitter",
+          "x": 5,
+          "y": 1,
+          "orientation": "\\",
+          "fixed": true
+        },
+        {
+          "type": "filter",
+          "x": 2,
+          "y": 3,
+          "color": "blue"
+        },
+        {
+          "type": "portal",
+          "x": 2,
+          "y": 0,
+          "pairId": "A"
+        },
+        {
+          "type": "portal",
+          "x": 5,
+          "y": 3,
+          "pairId": "A"
+        },
+        {
+          "type": "crystal",
+          "x": 5,
+          "y": 0,
+          "color": "blue"
+        },
+        {
+          "type": "crystal",
+          "x": 0,
+          "y": 6,
+          "color": "blue"
+        }
+      ]
+    }
+  ]
+}

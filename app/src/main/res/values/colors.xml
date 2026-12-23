@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_night">#0B1026</color>
+    <color name="surface_panel">#121A3A</color>
+    <color name="grid_line">#1E2748</color>
+    <color name="beam_white">#FFF4C2</color>
+</resources>
